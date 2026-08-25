@@ -1,0 +1,71 @@
+/*Ejercicio 1*/
+.title{
+    text-align: center;
+}
+
+main{
+    section{
+        h1{
+            background-color: gray;
+            padding: 10px;
+        }
+        p{
+            text-align: justify;
+            font-size: 20px;
+        }
+        img{
+            width: 150px;
+            margin-right: 15px;
+            float: left;
+        }
+        .title-exercise{
+            background-color: none;
+        }
+    }
+}
+/* ---------------------------------------------------------------------- */
+/*Ejercicio 2*/
+.grid-colores{
+    display: grid;
+    grid-template-columns: repeat(4, 10rem);
+}
+/* ---------------------------------------------------------------------- */
+/*Ejercicio 3*/
+.grid-colores-fondo{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-colores-fondo div{
+    color:white;
+    font-weight: bold;
+    padding: 1rem;
+    font-size: 2rem;
+}
+
+.cuatro{
+    grid-column: span 4;
+}
+
+.dos{
+    grid-column:span 2;
+}
+/* ---------------------------------------------------------------------- */
+/*Ejercicio 4*/
+.grid-colores-ej4{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    /*Sin width*/
+    /*gap: 70px;*/    
+    max-width: 400px;
+    padding: 20px;
+    background-color: #020d1b;
+}
+
+.grid-colores-ej4 .cuadrado{
+    aspect-ratio: 1/1;
+    border-radius: 8px;
+    
+}
+
